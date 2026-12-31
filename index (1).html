@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3b0d36">
+<title>For Rose Rehman</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Mulish:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<button id="music" aria-pressed="false">♪ Play music</button>
+
+<main>
+  <section class="scene on" id="s-open">
+    <div class="moon" aria-hidden="true"></div>
+    <h1><small>For</small> <span data-full></span></h1>
+    <p>The year saved its most beautiful day for last.</p>
+    <button class="btn" data-go="s-cake">Open your surprise</button>
+  </section>
+
+  <section class="scene" id="s-cake">
+    <h2>Happy birthday, <span data-full></span></h2>
+    <p id="hint">Close your eyes, make a wish, then tap each candle.</p>
+    <div class="cake">
+      <div id="candles"></div>
+      <div class="tier top"></div>
+      <div class="tier bottom"></div>
+      <div class="plate"></div>
+    </div>
+    <button class="btn hide" id="toLetter" data-go="s-her">There is something to see</button>
+  </section>
+
+  <section class="scene" id="s-her">
+    <h2>My favourite view</h2>
+    <figure class="portrait"><div><img src="rose.jpg" alt="Rose in a red saree, smiling behind her hand"></div></figure>
+    <p class="line">Aur yeh ada… bas, dil yahin reh gaya.</p>
+    <button class="btn" data-go="s-letter">Read your letter</button>
+  </section>
+
+  <section class="scene" id="s-letter">
+    <article class="paper">
+      <p id="typed"></p>
+      <p class="sign hide" id="sign">Sirf tumhara, ♥</p>
+    </article>
+    <button class="btn ghost" id="skip">Show the whole letter</button>
+    <button class="btn hide" id="toMem" data-go="s-mem">See our memories</button>
+  </section>
+
+  <section class="scene" id="s-mem">
+    <h2>Little pieces of us</h2>
+    <figure class="polaroid" id="card">
+      <div class="frame"><img id="img" alt=""><span id="empty"></span></div>
+      <figcaption id="cap"></figcaption>
+    </figure>
+    <div class="nav">
+      <button class="btn ghost" id="prev">Previous</button>
+      <span id="count"></span>
+      <button class="btn ghost" id="next">Next</button>
+    </div>
+    <h3>Our story so far</h3>
+    <ol id="timeline"></ol>
+    <button class="btn" data-go="s-end">One last surprise</button>
+  </section>
+
+  <section class="scene" id="s-end">
+    <h2 id="final"></h2>
+    <p>Tap anywhere to light up the sky.</p>
+    <button class="btn ghost" data-go="s-open">Experience it again</button>
+  </section>
+</main>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
